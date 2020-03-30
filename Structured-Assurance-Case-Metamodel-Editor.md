@@ -1,5 +1,3 @@
-# Structured Assurance Case Metamodel Editor
-
 The Structured Assurance Case Editor provides a graphical editor for easier specification of of [SACM](https://www.omg.org/spec/SACM/) instances and editor support for the correct usage of SACM model patterns. The editor mostly conforms with the concrete syntax for the argumentation metamodel defined in the [official specification](https://www.omg.org/spec/SACM/2.1/Beta1/PDF).
 
 - [Structured Assurance Case Metamodel Editor](#structured-assurance-case-metamodel-editor)
